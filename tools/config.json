@@ -1,0 +1,33 @@
+{
+ "n": 3932,
+ "name": "Investing Habits Coach",
+ "function": "hands-on coach for investing for beginners with weekly challenges and progress tracking",
+ "palette": "#a78bfa",
+ "layout": "dial",
+ "port": 39320,
+ "defaults": [
+  100,
+  12.0,
+  6.0,
+  75.0
+ ],
+ "result": [
+  1200.0,
+  450.0,
+  50.0,
+  750.0
+ ],
+ "inputs": [
+  "Weekly challenge amount",
+  "Weeks in the challenge",
+  "Weeks completed so far",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Challenge target total",
+  "Set aside so far",
+  "Adherence so far (%)",
+  "Still to go"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"24\" r=\"10\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"7\"/><path d=\"M60 34 V100 M34 52 H86 M26 78 #a78bfa34 96 86 96 94 78 M26 78 L20 62 M94 78 L100 62\" fill=\"none\" stroke=\"#a78bfa\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
